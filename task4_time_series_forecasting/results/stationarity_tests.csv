@@ -1,0 +1,5 @@
+Transformation,ADF statistic,p-value,Critical value (5%),Stationary (p<0.05)
+Original series,-1.351,0.6055,-2.897,No
+First difference (d=1),-6.065,0.0,-2.897,Yes
+Seasonal difference (lag 12),-5.01,0.0,-2.903,Yes
+Seasonal + first difference,-3.359,0.0125,-2.904,Yes
